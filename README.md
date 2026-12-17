@@ -31,7 +31,6 @@
     <img align="center" height="30" width="40" alt="TensorFlow logo" src="https://github.com/devicons/devicon/blob/master/icons/tensorflow/tensorflow-original.svg" />
     <br>
     <br>
-    <img align="center" height="30" width="40" alt="aws logo" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
     <img align="center" height="30" width="40" alt="mysql logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
     <img align="center" height="30" width="40" alt="mongodb logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
     <img align="center" height="30" width="40" alt="firebase logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" />
